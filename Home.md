@@ -3,22 +3,29 @@ Welcome to the Boulder-Soldier wiki!
 Game Ideas:
 •	Puzzles:
 o	Variety, screen share and plan
-o	
+
+	
 •	Flying enemies
 o	Diverse enemies
 o	
+
 •	Way to progress
 o	Boss fight at end.
 o	Beat puzzles
+
 •	Open world
+
 •	Timing
 o	Jumps
 o	Dashing/rolling
+
 •	Collectibles 
 o	Bullets
 o	weapons
+
 •	Switching worlds
-o	Got to see after experimenting 
+o	Got to see after experimenting
+ 
 •	Checkpoints
 o	Flag to mark where to respond.
 
