@@ -1,6 +1,7 @@
 Welcome to the Boulder-Soldier wiki!
 
 Game Ideas:
+
 •	Puzzles:
 o	Variety, screen share and plan
 
